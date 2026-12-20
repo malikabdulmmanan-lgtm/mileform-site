@@ -13,14 +13,12 @@ service-dedicated-transport.html, 404.html
 then open http://localhost:8000/
 
 ## Notes
-- Built with Webflow; motion uses Webflow Interactions (IX3) with GSAP 3.15.0,
-  ScrollTrigger and SplitText, plus native Rive (.riv) and Lottie (.lottie) elements.
+- Motion uses GSAP 3.15.0, ScrollTrigger and SplitText, plus native
+  Rive (.riv) and Lottie (.lottie) elements.
 - The quote form is visually intact but real submission is disabled in this static
   copy. Connect your own form backend (e.g. Formspree, Netlify Forms, your API)
   before launch.
 - Analytics/review/tracker scripts and the Cloudflare Turnstile script were removed.
-- Footer links to Style Guide / Instructions / Licenses / Changelog still point to
-  the reference site; those pages were not copied.
 - GitHub Pages: Settings -> Pages -> Deploy from a branch -> main -> / (root).
 - Binary-asset note: this repository was pushed through a text-only connector, so
   images/fonts/Rive/Lottie files are embedded as data URIs in
