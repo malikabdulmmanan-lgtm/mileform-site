@@ -25,7 +25,8 @@ jobs:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTPP_PASS }}
-          protocol: ftp
+          protocol: ftps
+          security: loose
           port: 21
           local-dir: ./
           server-dir: ./
