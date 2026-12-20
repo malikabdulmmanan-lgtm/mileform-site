@@ -1,7 +1,7 @@
-# Mileform site (static copy)
+# GM Group Transportation LLC site
 
-Static front-end copy of https://mileform.webflow.io/ , extracted 2026-12-20 with the
-site owner's permission, for hosting on GitHub Pages.
+Website for GM Group Transportation LLC, hosted on GitHub Pages.
+Branding (company name, logo, brand blue #0090F0) applied 2026-12-20.
 
 ## Pages
 index.html, services.html, network.html, about.html, request-a-quote.html,
