@@ -24,7 +24,7 @@ then open http://localhost:8000/
 - GitHub Pages: Settings -> Pages -> Deploy from a branch -> main -> / (root).
 - Binary-asset note: this repository was pushed through a text-only connector, so
   images/fonts/Rive/Lottie files are embedded as data URIs in
-  assets/js/embedded-assets.js (and fonts inside the CSS). If you later push with
+  assets/js/embedded-assets-*.js chunks (and fonts inside the CSS). If you later push with
   git, you can replace that bundle with the real files under assets/ and remove
   the small swap script from each page.
 - Legal: see LICENSES.md. Replace AI-generated photography and fictional content
